@@ -247,42 +247,4 @@ app_license = "mit"
 # List of apps whose translatable strings should be excluded from this app's translations.
 # ignore_translatable_strings_from = []
 
-fixtures = [
-    {
-        "dt": "Client Script"
-    },
-    {
-        "dt": "Server Script"
-    },
-    {
-        "dt": "Workflow State"
-    },
-    {
-        "dt": "Workflow"
-    },
-    {
-        "dt": "Custom Field",
-        "filters": [
-            ["module", "=", "Bricks"],
-            ["name", "!=", "Brick Production-workflow_state"]
-        ]
-    },
-    {
-        "dt": "Property Setter",
-        "filters": [
-            ["module", "=", "Bricks"]
-        ]
-    },
-    {
-        "dt": "DocType",
-        "filters": [
-            ["custom", "=", 1]
-        ]
-    },
-    {
-        "dt": "Print Format",
-        "filters": [
-            ["standard", "=", "No"]
-        ]
-    }
-]
+fixtures = []
