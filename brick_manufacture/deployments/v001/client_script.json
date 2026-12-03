@@ -1,0 +1,16 @@
+{
+  "format_version": 1,
+  "doctype": "Client Script",
+  "total_records": 1,
+  "records": [
+    {
+      "doctype": "Client Script",
+      "name": "Deployment Safety Test",
+      "dt": "Brick Production",
+      "view": "Form",
+      "enabled": 1,
+      "module": null,
+      "script": "frappe.ui.form.on(\"Brick Production\", {\n    refresh(frm) {\n        frm.add_custom_button(\"Deployment Test\", function () {\n            frappe.msgprint(\"Version 1 - Deployed from Testing\");\n        });\n    }\n});"
+    }
+  ]
+}
